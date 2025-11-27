@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raiz Urbana</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+         <header>
+    <div class="container">
+
+        <div class="lateral">
+        
+        </div>
+        
+        <div class="conteudo">
+        
+            <div class="topo">
+            
+            <h1 id="titulo"> Raiz Urbana: Maior empresa de automoveis sustentaveis</h1>
+        
+        </div>
+        <nav>
+        <div class="baixo">
+
+            <a href="trabalho.html" class="link">Trabalhos</a>
+
+        <a href="galeria.html" class="link">Galeria</a>
+
+        <div class="menu">
+            <a href="produtos.html" class="link"> Produtos</a>
+            <div class="submenu">
+              <a href="produtos.html">Carros Elétricos</a>
+              <a href="produtos.html">Patinetes</a>
+              <a href="produtos.html">App de Caminhada</a>
+              <a href="produtos.html" >App de Transporte</a>
+              <a href="produtos.html" >Bicicletas</a>
+              <a href="produtos.html" >Skates</a>
+              <a href="produtos.html">Patins</a>
+
+            </div>
+        </div>
+       
+
+        <a href="index.html" class="link"> Inicio</a>
+
+        <a href="fac.html" class="link" > Faq</a>
+        
+
+        </div>
+    </nav>
+
+    <div id="botao">
+    <input id="toggle" type="checkbox" />
+
+    <!-- botão que abre/fecha -->
+    <label for="toggle" class="btn" aria-hidden="true" title="Abrir menu">≡</label>
+  
+    <!-- overlay (clicar fecha por ser label inexistente - neste exemplo é só visual) -->
+    <label for="toggle" class="overlay" title="Fechar"></label>
+  
+    <!-- painel lateral -->
+    <aside class="panel" role="dialog" aria-label="Menu lateral">
+      <h3>Menu</h3>
+      <nav>
+        
+        <a href="trabalho.html">Trabalhos</a>
+        <a href="galeria.html">Galeria</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="fac.html">Faq</a>
+        <a href="index.html">Início</a>
+      </nav>
+    </aside>
+    </div>
+    </div>
+      </div>
+
+    </header>
+    <section  id="formulario">
+        <div id="contato">
+            <h1>Entre em contato conosco</h1>
+        </div>
+        <div>
+    <form action="mailto:ignotti.neto@aluno.ifsp.edu.br" method="post" enctype="text/plain">
+  <label for="nome" >Nome:</label><br>
+  <input type="text" id="nome" name="nome" required placeholder="Digite seu nome completo aqui"><br><br>
+
+  <label for="email" >E-mail:</label><br>
+  <input type="email" id="email" name="email" required placeholder="Digite seu e-mail aqui"><br><br>
+
+  <label for="mensagem" >Mensagem:</label><br>
+  <textarea id="mensagem" name="mensagem" rows="4" required placeholder="Digite o assunto da sua mensagem aqui"></textarea><br><br>
+
+  <div id="botao">  
+    <input type="submit" value="Enviar">
+  <input type="reset" value="cancelar">
+    </div>
+
+</form>
+</div>
+</section>
+
+    <footer id="rodape">
+        <h2>
+        &copy; Todos os direitos reservados por Raiz Urbana
+            </h2>
+    </footer>
+
+
+    
+</body>
+</html>
